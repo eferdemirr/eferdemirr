@@ -44,7 +44,7 @@ Yönetim Bilişim Sistemleri lisans öğrencisiyim. Yazılım ürünlerinin saha
 #### **TıkMenüm** — *Kurucu Ortak & İş Geliştirme Sorumlusu*
 `Aktif SaaS Girişimi` • [tikmenum.com](https://tikmenum.com)
 
-* **B2B Saha Satışı ve Müşteri Kazanımı:** Restoran ve kafe işletmeleriyle birebir ürün demoları ve görüşmeler yaparak **[X]+** aktif işletmenin sisteme dahil edilmesini (onboarding) sağladım.
+* **B2B Saha Satışı ve Müşteri Kazanımı:** Restoran ve kafe işletmeleriyle birebir ürün demoları ve görüşmeler yaparak bir çok aktif işletmenin sisteme dahil edilmesini (onboarding) sağladım.
 * **Ürün Geliştirme ve Geri Bildirim Analizi:** İşletme sahiplerinden ve son kullanıcılardan toplanan geri bildirimleri yazılım ekibine aktararak dijital menü ve yapay zeka asistanı özelliklerinin geliştirilmesine katkı sağladım.
 * **Pazarlama ve Fiyatlandırma Stratejisi:** Yerel işletmelere uygun B2B paketler ve saha pazarlama kurguları oluşturarak müşteri kazanım hızını artırdım.
 * **Müşteri İlişkileri Yönetimi:** Kurulum sonrası süreçleri takip ederek işletmelerin sistemi aktif kullanmasını ve memnuniyet sürekliliğini sağladım.
@@ -66,7 +66,7 @@ Yönetim Bilişim Sistemleri lisans öğrencisiyim. Yazılım ürünlerinin saha
 
 ### Eğitim
 
-**Yönetim Bilişim Sistemleri (Lisans)** — *Devam Ediyor*
+**Yönetim Bilişim Sistemleri Tarsus Üniversitesi(Lisans)** — *Devam Ediyor*
 
 ---
 
