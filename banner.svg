@@ -1,0 +1,78 @@
+<svg width="1000" height="230" viewBox="0 0 1000 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-obsidian" x1="0" y1="0" x2="1000" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020712" />
+      <stop offset="50%" stop-color="#060E21" />
+      <stop offset="100%" stop-color="#020712" />
+    </linearGradient>
+
+    <radialGradient id="glow-left" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 60) scale(260 150)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#020712" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-right" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 170) scale(260 150)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#020712" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="edge-highlight" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="subtle-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#0F172A" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="230" rx="12" fill="url(#bg-obsidian)" />
+  <rect width="1000" height="230" rx="12" fill="url(#subtle-grid)" opacity="0.85" />
+  <rect width="1000" height="230" rx="12" fill="url(#glow-left)" />
+  <rect width="1000" height="230" rx="12" fill="url(#glow-right)" />
+  <rect x="0.5" y="0.5" width="999" height="229" rx="11.5" stroke="#1E293B" stroke-width="1" />
+
+  <rect x="160" y="1" width="680" height="1.5" fill="url(#edge-highlight)" />
+  <rect x="160" y="227.5" width="680" height="1.5" fill="url(#edge-highlight)" />
+
+  
+  <path id="signal-left" d="M 45 72 H 140 L 175 115 H 240" stroke="#1E293B" stroke-width="1.5" />
+  <circle cx="45" cy="72" r="3" fill="#38BDF8" opacity="0.6" />
+  <circle cx="240" cy="115" r="3.5" fill="#0EA5E9" />
+  <circle r="3" fill="#38BDF8">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M 45 72 H 140 L 175 115 H 240" />
+  </circle>
+
+  
+  <path id="signal-right" d="M 955 158 H 860 L 825 115 H 760" stroke="#1E293B" stroke-width="1.5" />
+  <circle cx="955" cy="158" r="3" fill="#818CF8" opacity="0.6" />
+  <circle cx="760" cy="115" r="3.5" fill="#6366F1" />
+  <circle r="3" fill="#818CF8">
+    <animateMotion dur="3.2s" repeatCount="indefinite" path="M 955 158 H 860 L 825 115 H 760" />
+  </circle>
+
+  
+  <text x="500" y="58" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="11.5" font-weight="700" letter-spacing="3">
+    MANAGEMENT INFORMATION SYSTEMS  •  B2B GROWTH &amp; MINI-ERP
+  </text>
+
+  
+  <text x="500" y="112" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="4.5">
+    EFE ERDEMİR
+  </text>
+
+  
+  <text x="500" y="146" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="14.5" font-weight="500" letter-spacing="0.4">
+    Modular Management Systems  |  Field Sales &amp; Product Strategy
+  </text>
+
+  
+  <rect x="392" y="170" width="216" height="32" rx="16" fill="#091124" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="416" cy="186" r="3.5" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="508" y="190" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="0.5">
+    eferdemir.com  ↗
+  </text>
+</svg>

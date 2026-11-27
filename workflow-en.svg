@@ -1,0 +1,36 @@
+<svg width="1000" height="164" viewBox="0 0 1000 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="164" rx="12" fill="#020712" stroke="#1E293B" stroke-width="1" />
+
+  
+  <rect x="24" y="22" width="290" height="120" rx="8" fill="#070E20" stroke="#1E293B" stroke-width="1" />
+  <text x="44" y="48" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5">01 / FIELD &amp; B2B SALES</text>
+  <text x="44" y="74" fill="#F8FAFC" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="16" font-weight="700">Customer Acquisition</text>
+  <text x="44" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5">In-person product demos, B2B</text>
+  <text x="44" y="116" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5">negotiation, and client onboarding.</text>
+
+  
+  <line x1="314" y1="82" x2="355" y2="82" stroke="#1E293B" stroke-width="1.5" />
+  <circle r="3" fill="#38BDF8">
+    <animateMotion dur="2s" repeatCount="indefinite" path="M 314 82 L 355 82" />
+  </circle>
+
+  
+  <rect x="355" y="22" width="290" height="120" rx="8" fill="#070E20" stroke="#1E293B" stroke-width="1" />
+  <text x="375" y="48" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5">02 / ANALYSIS &amp; PRODUCT</text>
+  <text x="375" y="74" fill="#F8FAFC" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="16" font-weight="700">Process &amp; Data Design</text>
+  <text x="375" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5">Translating field feedback into</text>
+  <text x="375" y="116" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5">requirements and product roadmaps.</text>
+
+  
+  <line x1="645" y1="82" x2="686" y2="82" stroke="#1E293B" stroke-width="1.5" />
+  <circle r="3" fill="#818CF8">
+    <animateMotion dur="2s" repeatCount="indefinite" path="M 645 82 L 686 82" />
+  </circle>
+
+  
+  <rect x="686" y="22" width="290" height="120" rx="8" fill="#070E20" stroke="#1E293B" stroke-width="1" />
+  <text x="706" y="48" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.5">03 / SYSTEM ARCHITECTURE</text>
+  <text x="706" y="74" fill="#F8FAFC" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="16" font-weight="700">Modular Solutions</text>
+  <text x="706" y="98" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5">TıkMenüm SaaS growth and</text>
+  <text x="706" y="116" fill="#94A3B8" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5">modular Mini-ERP management tools.</text>
+</svg>
