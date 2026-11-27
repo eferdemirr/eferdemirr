@@ -1,3 +1,6 @@
+<div align="right">
+  <a href="./README.md">Türkçe</a> &nbsp;|&nbsp; <b>English</b>
+</div>
 <div align="center">
   <a href="https://eferdemir.com/" target="_blank">
     <img src="./banner.svg" alt="Efe Erdemir — eferdemir.com" width="100%" />
