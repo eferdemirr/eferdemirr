@@ -44,7 +44,7 @@ I am a Management Information Systems undergraduate focused on B2B customer acqu
 #### **TıkMenüm** — *Co-Founder & Business Development Lead*
 `Active SaaS Startup` • [tikmenum.com](https://tikmenum.com)
 
-* **B2B Field Sales & Customer Acquisition:** Conducted in-person product demonstrations and negotiations with restaurant and café owners, onboarding **[X]+** active commercial accounts.
+* **B2B Field Sales & Customer Acquisition:** Conducted in-person product demonstrations and negotiations with restaurant and café owners, onboarding many active commercial accounts.
 * **Product Feedback & Alignment:** Collected field insights from merchants and diners, collaborating directly with the engineering team to shape digital menu and AI assistant features.
 * **Go-to-Market & Pricing Strategy:** Structured localized B2B pricing tiers and field marketing playbooks to accelerate merchant adoption.
 * **Client Relations & Retention:** Managed post-onboarding merchant support to ensure consistent platform usage and customer satisfaction.
@@ -66,7 +66,7 @@ I am a Management Information Systems undergraduate focused on B2B customer acqu
 
 ### Education
 
-**B.S. in Management Information Systems** — *In Progress*
+**B.S. in Management Information Systems Tarsus University** — *In Progress*
 
 ---
 
